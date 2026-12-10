@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Outlook Add-in Hosting Test</title>
+  <link rel="stylesheet" href="taskpane.css">
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <script src="taskpane.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Outlook Add-in Hosting Test</h1>
+    <p>This page checks whether the HTML, CSS, JavaScript, and Office.js load in Outlook.</p>
+    <section aria-live="polite">
+      <p><strong>JavaScript:</strong> <span id="js-status">Not loaded</span></p>
+      <p><strong>Office.js:</strong> <span id="office-status">Checking...</span></p>
+      <p><strong>Host:</strong> <span id="host-status">Unknown</span></p>
+      <p><strong>Item type:</strong> <span id="item-status">Unknown</span></p>
+    </section>
+    <button id="check-button" type="button">Run check again</button>
+    <p id="message" role="status"></p>
+    <small>No data is sent or saved. This test does not modify your event.</small>
+  </main>
+</body>
+</html>
